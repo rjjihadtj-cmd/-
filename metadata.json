@@ -1,0 +1,6 @@
+{
+  "name": "টেলিকম বোনাস বিডি — শেয়ার ও অফার আনলক",
+  "description": "বাংলা মোবাইল-ফার্স্ট সোশ্যাল মিডিয়া পোস্ট ও ১০-শেয়ার আনলক সিস্টেম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
